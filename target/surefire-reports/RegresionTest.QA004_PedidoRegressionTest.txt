@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: RegresionTest.QA004_PedidoRegressionTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.937 s -- in RegresionTest.QA004_PedidoRegressionTest

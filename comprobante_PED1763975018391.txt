@@ -1,0 +1,13 @@
+--- Comprobante de Pedido PizzaLab ---
+ID: PED1763975018391
+Pizza: Americana
+Tamaño: GRANDE
+Masa: CLASICA
+Ingredientes: [Champiñones (S/ 2.0), Queso extra (S/ 1.5)]
+Cantidad: 2
+Tipo de consumo: LOCAL
+Método de pago: TARJETA
+Tipo comprobante: BOLETA
+Documento: 12345678
+Total: S/ 0.00
+--------------------------------------

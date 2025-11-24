@@ -1,0 +1,6 @@
+PedidoTest\PedidoTest.class
+RegresionPago\QA012_PagoRegressionTest.class
+RegresionTest\QA004_PedidoRegressionTest.class
+RegresionCocinaTest\QA008_CocinaRegressionTest$DummyCocinaObserver.class
+CocinaTest\IntegracionCocinaTest.class
+RegresionCocinaTest\QA008_CocinaRegressionTest.class

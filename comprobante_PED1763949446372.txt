@@ -1,0 +1,13 @@
+--- Comprobante de Pedido PizzaLab ---
+ID: PED1763949446372
+Pizza: null
+Tamaño: null
+Masa: null
+Ingredientes: []
+Cantidad: 1
+Tipo de consumo: null
+Método de pago: null
+Tipo comprobante: null
+Documento: null
+Total: S/ 0.00
+--------------------------------------
